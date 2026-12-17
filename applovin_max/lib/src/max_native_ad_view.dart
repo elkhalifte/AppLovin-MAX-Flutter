@@ -1,6 +1,6 @@
 import 'package:applovin_max/applovin_max.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
 const String _viewType = "applovin_max/nativeadview";
